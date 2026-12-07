@@ -30,7 +30,7 @@
         <servlet.version>6.0.0</servlet.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <easy-mock.version>5.7.0</easy-mock.version>
-        <jackson.version>2.22.4</jackson.version>
+        <jackson.version>2.23.0</jackson.version>
         <commons-io.version>2.22.0</commons-io.version>
         <mina.version>2.2.10</mina.version>
         <ical4j.version>4.0.8</ical4j.version>
